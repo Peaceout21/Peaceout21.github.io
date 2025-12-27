@@ -1,0 +1,32 @@
+# GitHub Pages Configuration
+
+# Site settings
+title: Arjun Debnath - ML Solutions Architect
+description: Senior Data Scientist specializing in production ML/DL solutions
+author: Arjun Debnath
+email: arjundebnath21@gmail.com
+
+# Theme
+theme: minima
+# Alternative themes you can try:
+# theme: jekyll-theme-minimal
+# theme: jekyll-theme-cayman
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude files
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# Social links (optional - for theme footer)
+github_username: Peaceout21
+linkedin_username: arjun-debnath
+
+# Google Analytics (optional - add your tracking ID)
+# google_analytics: UA-XXXXXXXXX-X
